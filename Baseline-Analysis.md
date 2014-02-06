@@ -12,4 +12,4 @@ There were 8045 questions, 2992 of which had correct answers in their respective
 Telling if an answer is more difficult than one might think. A direct string comparison will give many false negatives. Since this is an early prototype, the search team implemented it in two simple steps: lowercase both strings, and see if the correct answer given for the question was a substring of the predicted answer. If they were, the predicted answer is marked as correct.
 
 ## Next Direction
-The next step was taken almost concurrently with the baseline: to use [[Prebuilt Logistic Regression Analysis|logistic regression]] instead of an average.
+The next step was taken almost concurrently with the baseline: to use [[logistic regression|Prebuilt Logistic Regression Analysis]] instead of an average.
