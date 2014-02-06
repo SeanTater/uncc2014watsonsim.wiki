@@ -1,4 +1,3 @@
-## Overview
 Watsonsim's baseline is a prototype. The first pipeline consists of only two steps:
 - Index (once) and query search engines with default settings
 - Normalize and average the scores from the search engines to create a new ranked list
