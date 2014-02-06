@@ -5,6 +5,7 @@ In order to allow the teams to work in parallel, the search team sent a prebuilt
 
 ## Results
 ![Question Results](https://googledrive.com/host/0B8wOEC5-v5lXTTg2cUZwQzJ6cWs/question_results.svg)
+
 The score-average baseline for Watsonsim is commit 232051a2d4. You can find it in the [run db](http://watsonsim.herokuapp.com/runs).
 There were 8045 questions, 2992 of which had correct answers in their respective resultsets (37.1% recall). For 370 questions the correct answer was the top result in the final score (12.4% recall given the result was in the result set, 4.6% recall end-to-end). The metric of choice in this project, the mean reciprocal rank, was 0.2810.
 
