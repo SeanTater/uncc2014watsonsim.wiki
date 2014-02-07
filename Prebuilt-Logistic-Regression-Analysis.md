@@ -2,7 +2,7 @@ Once the pipeline prototype had been built, but before the pipeline had been int
 
 ## Results
 There were measurable performance improvements, which were unexpected on account of pessimism from the machine learning group. The accuracy is clearly not amazing but were already a significant improvement from the original results:
-![Prebuilt Linear Analysis Breakdown](https://googledrive.com/host/0B8wOEC5-v5lXTTg2cUZwQzJ6cWs/prebuilt-lr-analysis.svg)
+![Prebuilt Linear Analysis Breakdown](https://googledrive.com/host/0B8wOEC5-v5lXMU1sYVRvOWxwejA/prebuilt-lr-analysis.svg)
 
 There were 8045 questions with answers, 2992 had correct answers in the search results. Of those correct answers, 1101 were in the top 3 by rank in the final output, and 505 were the very top result.
 
