@@ -10,6 +10,6 @@ Probably the most important factor in Watsonsim's development is it's accuracy, 
 
 ## Documentation
 It can be uploaded, but since it is so easy to generate your own, there is no need to post it to the github.
-Following JavaDoc Standards: You can **generate** "template" **annotations** by using Control + Shift + J on a particular class.
+Following JavaDoc Standards: You can **generate** "template" **annotations** by using `Control` + `Alt` + `J` on a particular class.
 
 You can **view the full** JavaDoc **Documentation** by using the Project Menu -> and then selecting "**Generate Javadoc**"
