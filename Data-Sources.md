@@ -11,7 +11,7 @@ Our data comes from several sources, including:
  - Redirects, target and source
 - [Wikipedia pageview statistics](https://en.wikipedia.org/wiki/Wikipedia:Pageview_statistics), used as a scorer
 - Full texts of Shakespeare
-- [Bing Search](https://datamarket.azure.com/dataset/bing/search) (several thousand of which is cached in the database, to reduce traffic and to enable reproducability)
+- [Bing Search](https://datamarket.azure.com/dataset/bing/search) (several thousand queries are cached in the database, to reduce traffic and to enable reproducability)
 - [The DBPedia ontologies, as well as English labels, instance types, and short abstracts.](http://wiki.dbpedia.org/Downloads2014)
 
 We also have pre-indexed these in the archive:
