@@ -1,7 +1,7 @@
 # Download it
-We originally distributed our data using Dropbox but the bandwidth became prohibitive, so now we use Bittorrent. (Although this may not be a permanent situation.)
+We distribute our data on Dropbox but we are having troubles with bandwidth occasionally. If it works, it's usually the fastest method. You can download the [data/ archive](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.tar.gz), and the [database backup](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.pgdump)
 
-[Download the Latest Version (0.5.0)](https://dl.dropboxusercontent.com/u/92563044/watsonsim/torrent/0.5.0.torrent)
+[Otherwise, try the Bittorrent link (0.5.0)](https://dl.dropboxusercontent.com/u/92563044/watsonsim/torrent/0.5.0.torrent)
 
 # What it contains
 Our data comes from several sources, including:
