@@ -1,9 +1,12 @@
-# Download it
-We distribute our data on Dropbox but we are having troubles with bandwidth occasionally. If it works, it's usually the fastest method. You can download the [data/ archive](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.tar.gz), and the [database backup](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.pgdump)
+Since this is a knowledge-based application, we need serious sources of knowledge in order to power it. So there's a lot of data and a lot to download. We try to make it easy to setup, just two steps. But depending on your connection and machine, these two steps could take _quite some time_.
 
-[Otherwise, try the Bittorrent link (0.5.0)](https://dl.dropboxusercontent.com/u/92563044/watsonsim/torrent/0.5.0.torrent)
+## The Local Indexes (Indri, Lucene and Jena)
+We distribute our data on Dropbox but occasionally we get throttled. Report an issue (on the right) if there are problems. Just download the [data/ archive](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.tar.gz) and extract it into the already existing data/ directory, overwriting if necessary.
 
-# What it contains
+## The Relational Database
+Depending on the scale of the installation, you may prefer to use the [Postgres database backup](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.pgdump), but we recommend using the [SQLite database-in-a-file](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.db) until you are sure you have outgrown it.
+
+## What all we are using
 Our data comes from several sources, including:
 - [Wikipedia, Wiktionary and Wikiquotes XML dumps](https://en.wikipedia.org/wiki/Wikipedia:Database_download), from which we gather and use:
  - Articles, contiguously and separated into paragraphs
@@ -18,4 +21,4 @@ We also have pre-indexed these in the archive:
 - Using [Indri](http://www.lemurproject.org/indri.php) search on all the articles and paragraphs
 - Using [Lucene](https://lucene.apache.org/) on articles, paragraphs, and DBPedia labels
 - Using [Jena](https://jena.apache.org/) on everything else we downloaded from DBPedia.
-- Using [PostgreSQL](https://www.postgresql.org/) for the relational database dump, although whether it qualifies as indexed is debatable.
+- Using [PostgreSQL](https://www.postgresql.org/) and [SQLite](sqlite.org) for the relational database dump, both containing many tables indexed in several ways.
