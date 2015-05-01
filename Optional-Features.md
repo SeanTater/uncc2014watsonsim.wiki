@@ -20,3 +20,8 @@ Google web search development was discontinued several months ago but it may yet
     - Choose "Search any site" (but you have to pick a domain, maybe wikipedia.org would be good)
     - Edit the custom search you just made. In "Sites to search", change "Search only included sites" to "Search the entire web but emphasize included sites"
     - Get the search engine ID, put it in the config
+
+## Additional scripts
+Some of our scripts are written in Python and are there more for reference than public use. For the scripts, which you do not need for simple queries, you should install the following:
+  - Python 2.6+
+  - psycopg2, which you can install with `pip install psycopg2`, or as python-psycopg2 in ubuntu and fedora
