@@ -1,5 +1,9 @@
 Watsonsim can also use a few features that we don't include on the front page, mostly in order to make installation less daunting:
 
+## Indri local search
+Indri is a large part of the Watsonsim architecture and we enable this feature. It's disabled by default because the native library can be difficult to setup. But if you can, enable it. It will greatly improve accuracy (although it comes at a serious speed cost).
+- [Indri search library (native)](http://www.lemurproject.org/indri.php), needs to be compiled with SWIG and Java, afterward copy the libindri_jni.* into uncc2014watsonsim/lib
+- To skip this step, set `indri_enabled = true` in config.properties.
 
 ## Bing web search
 Bing has a significant influence on the recall of the simulator because it has access to vastly more data than we can upload and distribute. Keep in mind queries are limited to 5000 per month for free accounts.
