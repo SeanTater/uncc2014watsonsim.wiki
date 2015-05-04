@@ -4,7 +4,7 @@ Since this is a knowledge-based application, we need serious sources of knowledg
 We distribute our data on Dropbox but occasionally we get throttled. Report an issue (on the right) if there are problems. Just download the [data/ archive](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.tar.gz) and extract it into the already existing data/ directory, overwriting if necessary.
 
 ## The Relational Database
-Depending on the scale of the installation, you may prefer to use the [Postgres database backup](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.pgdump), but we recommend using the [SQLite database-in-a-file](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.db) until you are sure you have outgrown it.
+Depending on the scale of the installation, you may prefer to use the [Postgres database backup](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.pgdump), but we recommend using the [SQLite database-in-a-file](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.db.xz) until you are sure you have outgrown it. (Unpack it first though; it's compressed to save bandwidth.)
 
 ## What all we are using
 Our data comes from several sources, including:
