@@ -11,8 +11,9 @@ But besides those things, we are also simply exploring the topic space (bit of a
   - LSA, available on Gensim, search index
   - LDA, same
   - word2vec, same
-- [GloVe vectors](http://nlp.stanford.edu/projects/glove/)
-- [Composes Best Predict Vectors](http://clic.cimec.unitn.it/composes/semantic-vectors.html)
+- [GloVe vectors](http://nlp.stanford.edu/projects/glove/):
+  We use Wikipedia 300 dimension (GWP300), and Common Crawl 840B-token 300 dimension (GCC840)
+- [Composes Best Predict Vectors (CBP)](http://clic.cimec.unitn.it/composes/semantic-vectors.html)
 
 # Simple evaluations
 These are using the equation format used in scripts/gensim/analog.py
@@ -20,17 +21,15 @@ These are using the equation format used in scripts/gensim/analog.py
 ## Analogical
 - `compare(w('king') - w('man') + w('woman'), w('queen'))`
   - Should be high (e.g. > 0.6)
-  - LSA: LDA: W2V: GloVe: CBP:
 - `queenish=w('king') - w('man') + w('woman'); compare(queenish, w('queen')) - compare(queenish, w('king'))`
   - Should be positive (low is ok)
-  - LSA: LDA: W2V: GloVe: CBP:
 - `compare(w('putin') - w('russia') + w('usa'), w('obama'))`
   - Should be high
-  - LSA: LDA: W2V: GloVe: CBP:
 - `potusish = w('putin') - w('russia') + w('usa'); compare(potusish, w('obama')) - compare(potusish, w('putin'))`
   - Should be positive
-  - LSA: LDA: W2V: GloVe: CBP:
 
 ## Synonymical
 - `compare(w('democrat'), w('republican'))`
-- `compare(w('democrat'), w('republican')) - compare(w('democrat'), w('
+  - Should be high
+- `compare(w('party'), w('republican')) - compare(w('party'), w('democrat'))`
+  - Should have low magnitude
