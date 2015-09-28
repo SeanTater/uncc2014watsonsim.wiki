@@ -18,6 +18,10 @@ But besides those things, we are also simply exploring the topic space (bit of a
 # Simple evaluations
 These are using the equation format used in scripts/gensim/analog.py
 
+![Three Semantic Equations](https://docs.google.com/spreadsheets/d/19hF0bS16Qp1OHBbf9p2LFL-1ShABY_li_WNkT29AnUs/pubchart?oid=1888717586&format=image)
+
+![Analogical Quality](https://docs.google.com/spreadsheets/d/19hF0bS16Qp1OHBbf9p2LFL-1ShABY_li_WNkT29AnUs/pubchart?oid=2034847095&format=image)
+
 ## Analogical
 - `compare(w('king') - w('man') + w('woman'), w('queen'))`
   - Should be high (e.g. > 0.6)
