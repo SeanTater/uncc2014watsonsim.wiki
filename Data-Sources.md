@@ -1,10 +1,10 @@
 Since this is a knowledge-based application, we need serious sources of knowledge in order to power it. So there's a lot of data and a lot to download. We try to make it easy to setup, just two steps. But depending on your connection and machine, these two steps could take _quite some time_.
 
 ## The Local Indexes (Indri, Lucene and Jena)
-We distribute our data on Dropbox but occasionally we get throttled. Report an issue (on the right) if there are problems. Just download the [data/ archive](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.tar.xz) and extract it into the already existing data/ directory, overwriting if necessary.
+We distribute our data on Dropbox but occasionally we get throttled. Report an issue (on the right) if there are problems. Just download the [data/ archive](http://watsonphd.com/arch/data-snapshot.tar.xz) and extract it into the already existing data/ directory, overwriting if necessary.
 
 ## The Relational Database
-Depending on the scale of the installation, you may prefer to use the [Postgres database backup](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.pgdump), but we recommend using the [SQLite database-in-a-file](https://dl.dropboxusercontent.com/u/92563044/watsonsim/data-snapshot.db.xz) until you are sure you have outgrown it. (Unpack it first though; it's compressed to save bandwidth.)
+Depending on the scale of the installation, you may prefer to use the [Postgres database backup](http://watsonphd.com/arch/data-snapshot.pgdump), but we recommend using the [SQLite database-in-a-file](http://watsonphd.com/arch/data-snapshot.tar.xz) until you are sure you have outgrown it. (Unpack it first though; it's compressed to save bandwidth.)
 
 ## What all we are using
 Our data comes from several sources, including:
