@@ -24,4 +24,4 @@ We also have pre-indexed these in the archive:
 - Using [PostgreSQL](https://www.postgresql.org/) and [SQLite](sqlite.org) for the relational database dump, both containing many tables indexed in several ways.
 
 ## In Development
-We're deciding better ways to synchronize the data we need for the project and we think we can do it with Bittorrent Sync instead of Dropbox, to avoid problems with bandwidth. So you should be able to [load the external data archive using a Bittorrent Sync link](https://link.getsync.com/#f=data&sz=0&t=1&s=GZL73PF2NVCJJ2KC4M7R5ZPNSFQFY4KJ&i=CQ27NZNFVZR6LARIWKSO3UTD5BNHROIGL&v=2.2).
+We're deciding better ways to synchronize the data we need for the project and we think we can do it with Bittorrent Sync instead of Dropbox, to avoid problems with bandwidth. So you should be able to [load the external data archive using a Bittorrent Sync link](https://link.getsync.com/#f=data&sz=78E9&t=1&s=GZL73PF2NVCJJ2KC4M7R5ZPNSFQFY4KJ&i=COOALSQBL5DVAUQGQPT3EM4K5FFGCMXIU&v=2.2).
